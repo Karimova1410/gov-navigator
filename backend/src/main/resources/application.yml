@@ -1,0 +1,19 @@
+server:
+  port: ${PORT:8080}
+
+spring:
+  application:
+    name: gov-navigator
+  datasource:
+    # Default: in-memory H2, so the app runs without installing PostgreSQL.
+    # docker-compose sets DB_URL / DB_USER / DB_PASSWORD to PostgreSQL.
+    url: ${DB_URL:jdbc:h2:mem:navigator;DB_CLOSE_DELAY=-1}
+    username: ${DB_USER:sa}
+    password: ${DB_PASSWORD:}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+
+nlp:
+  base-url: ${NLP_URL:http://localhost:8000}

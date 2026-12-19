@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мамлекеттик кызматтар навигатору · Навигатор госуслуг</title>
+<style>
+  :root {
+    --navy: #14224f; --navy-2: #1e2f66; --gold: #e2b65a; --bg: #f3f5fa;
+    --text: #1b2340; --muted: #5d6685; --line: #dfe4f0; --ok: #1f7a4d; --warn: #9a6b00;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; background: var(--bg); color: var(--text); }
+  header { background: var(--navy); color: #fff; padding: 28px 24px 84px; }
+  .wrap { max-width: 860px; margin: 0 auto; }
+  .eyebrow { color: var(--gold); letter-spacing: .14em; font-size: 12px; font-weight: 700; text-transform: uppercase; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-size: 30px; margin: 8px 0 6px; font-weight: 700; }
+  header p { margin: 0; color: #c9d1ea; }
+  .ask { background: #fff; border-radius: 14px; box-shadow: 0 10px 30px rgba(20,34,79,.14); padding: 18px; margin-top: -60px; }
+  form { display: flex; gap: 10px; }
+  textarea { flex: 1; resize: none; height: 56px; border: 1px solid var(--line); border-radius: 10px; padding: 14px; font: inherit; font-size: 16px; }
+  textarea:focus { outline: 2px solid var(--gold); border-color: transparent; }
+  button { background: var(--navy); color: #fff; border: 0; border-radius: 10px; padding: 0 22px; font-size: 15px; font-weight: 600; cursor: pointer; }
+  button:hover { background: var(--navy-2); }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .chip { background: var(--bg); border: 1px solid var(--line); color: var(--text); border-radius: 999px; padding: 6px 12px; font-size: 13px; cursor: pointer; font-weight: 400; }
+  .chip:hover { border-color: var(--gold); background: #fff8e8; }
+  #result { margin: 22px 0 40px; }
+  .card { background: #fff; border-radius: 14px; padding: 20px 22px; border: 1px solid var(--line); }
+  .meta { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+  .badge { font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: #eef1f8; color: var(--muted); }
+  .badge.lang { background: var(--navy); color: #fff; }
+  .badge.warn { background: #fff4d6; color: var(--warn); }
+  .badge.ok { background: #e3f4ea; color: var(--ok); }
+  h2 { font-family: Georgia, "Times New Roman", serif; margin: 4px 0 2px; font-size: 24px; }
+  .sub { color: var(--muted); margin: 0 0 14px; }
+  .conf { height: 6px; background: #eef1f8; border-radius: 6px; overflow: hidden; margin-bottom: 18px; }
+  .conf > div { height: 100%; background: var(--gold); }
+  ol.steps { list-style: none; padding: 0; margin: 0; counter-reset: s; }
+  ol.steps li { counter-increment: s; position: relative; padding: 14px 0 14px 48px; border-top: 1px solid var(--line); }
+  ol.steps li::before { content: counter(s); position: absolute; left: 0; top: 14px; width: 32px; height: 32px; border-radius: 50%; background: var(--navy); color: var(--gold); display: grid; place-items: center; font-weight: 700; }
+  .step-name { font-weight: 700; }
+  .step-ky { color: var(--muted); font-size: 14px; }
+  .row { font-size: 14px; margin-top: 6px; }
+  .row b { color: var(--muted); font-weight: 600; }
+  a { color: #1d4fb8; }
+  .source { font-size: 12px; color: var(--muted); margin-top: 8px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .alts { margin-top: 16px; font-size: 14px; color: var(--muted); }
+  .alts .chip { margin-left: 4px; }
+  .oos { border-left: 4px solid var(--gold); }
+  .error { color: #a3261b; }
+  footer { color: var(--muted); font-size: 12px; text-align: center; padding: 0 16px 30px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="eyebrow">Мамлекеттик кызматтар навигатору · Навигатор госуслуг</div>
+    <h1>Сурооңузду жазыңыз — Напишите свой вопрос</h1>
+    <p>Кыргызча, орусча же аралаш · По-кыргызски, по-русски или вперемешку</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="ask">
+    <form id="f">
+      <textarea id="q" placeholder="Мисалы: Балам төрөлдү, кандай документтер керек?" maxlength="1000"></textarea>
+      <button type="submit">Табуу · Найти</button>
+    </form>
+    <div class="chips" id="examples"></div>
+  </section>
+  <section id="result"></section>
+</main>
+
+<footer>
+  Система не оказывает услуги и не заменяет «Түндүк»: она подсказывает, какие услуги нужны, и ведёт к официальным каналам.
+  Не вводите ПИН, номера телефонов и другие личные данные.
+</footer>
+
+<script>
+const EXAMPLES = [
+  "Балам төрөлдү, кандай документтер керек?",
+  "Как открыть ИП?",
+  "Бишкекке переехал, прописка кантип жасайм?",
+  "Паспортумдун мөөнөтү бүттү",
+  "Какая погода завтра?"
+];
+const LANG = { ky: "Кыргызча", ru: "Русский", mixed: "Аралаш · Смешанный", other: "Другой" };
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+EXAMPLES.forEach(t => {
+  const b = document.createElement("button");
+  b.type = "button"; b.className = "chip"; b.textContent = t;
+  b.onclick = () => { $("q").value = t; ask(); };
+  $("examples").appendChild(b);
+});
+
+$("f").addEventListener("submit", e => { e.preventDefault(); ask(); });
+$("q").addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); ask(); } });
+
+async function ask() {
+  const text = $("q").value.trim();
+  if (!text) return;
+  $("result").innerHTML = '<div class="card">…</div>';
+  try {
+    const r = await fetch("/api/ask", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ text }) });
+    const data = await r.json();
+    if (!r.ok) throw new Error(data.error || r.statusText);
+    render(data);
+  } catch (err) {
+    $("result").innerHTML = `<div class="card error">${esc(err.message)}</div>`;
+  }
+}
+
+function render(d) {
+  const ky = d.language === "ky";
+  const meta = `<div class="meta">
+      <span class="badge lang">${esc(LANG[d.language] || d.language)}</span>
+      <span class="badge">${(d.confidence * 100).toFixed(0)}% уверенность</span>
+      <span class="badge">${esc(d.model)} · ${d.latencyMs} ms</span></div>`;
+  const alts = (d.alternatives || []).length
+    ? `<div class="alts">${ky ? "Же сиз муну издеп жатасызбы:" : "Возможно, вы имели в виду:"} ${d.alternatives.map(a =>
+        `<button class="chip" type="button" data-q="${esc(a.titleRu)}">${esc(ky ? a.titleKy : a.titleRu)}</button>`).join("")}</div>` : "";
+
+  if (d.outOfScope) {
+    $("result").innerHTML = `<div class="card oos">${meta}<h2>${ky ? "Түшүнө алган жокмун" : "Ситуация не определена"}</h2>
+      <p class="sub">${esc(d.message)}</p>${alts}</div>`;
+  } else {
+    const s = d.situation;
+    const steps = d.steps.map(st => `<li>
+        <div class="step-name">${esc(ky ? st.nameKy : st.nameRu)}</div>
+        <div class="step-ky">${esc(ky ? st.nameRu : st.nameKy)}</div>
+        ${st.agency ? `<div class="row"><b>${ky ? "Мекеме" : "Орган"}:</b> ${esc(st.agency)}</div>` : ""}
+        ${st.whereToApply ? `<div class="row"><b>${ky ? "Кайда" : "Где"}:</b> ${esc(st.whereToApply)}</div>` : ""}
+        <div class="row"><b>${ky ? "Документтер" : "Документы"}:</b> ${st.documents ? esc(st.documents) : "<i>уточняется</i>"}</div>
+        ${st.url ? `<div class="row"><a href="${esc(st.url)}" target="_blank" rel="noopener">${esc(st.url)}</a></div>` : ""}
+        <div class="source">
+          ${st.verified ? `<span class="badge ok">Текшерилди · Проверено ${esc(st.checkedOn || "")}</span>` : `<span class="badge warn">Текшерилүүдө · Проверяется</span>`}
+          ${st.sourceUrl ? `<a href="${esc(st.sourceUrl)}" target="_blank" rel="noopener">${ky ? "Булак" : "Источник"}</a>` : ""}
+        </div></li>`).join("");
+    $("result").innerHTML = `<div class="card">${meta}
+      <h2>${esc(ky ? s.titleKy : s.titleRu)}</h2><p class="sub">${esc(ky ? s.titleRu : s.titleKy)}</p>
+      <div class="conf"><div style="width:${(d.confidence * 100).toFixed(0)}%"></div></div>
+      <ol class="steps">${steps}</ol>${alts}</div>`;
+  }
+  document.querySelectorAll(".alts .chip").forEach(b => b.onclick = () => { $("q").value = b.dataset.q; ask(); });
+}
+</script>
+</body>
+</html>

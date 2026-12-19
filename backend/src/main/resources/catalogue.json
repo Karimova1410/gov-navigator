@@ -1,0 +1,130 @@
+[
+  {
+    "code": "birth_of_child",
+    "titleRu": "Рождение ребёнка",
+    "titleKy": "Баланын төрөлүшү",
+    "titleEn": "Birth of a child",
+    "steps": [
+      {
+        "nameRu": "Государственная регистрация рождения (свидетельство о рождении)",
+        "nameKy": "Төрөлгөндүгүн мамлекеттик каттоо (туулгандыгы тууралуу күбөлүк)",
+        "agency": "Департамент регистрации населения (ЗАГС), ЦОН",
+        "whereToApply": "В ЦОН или онлайн через госпортал электронных услуг, раздел «Семья»",
+        "documents": "Паспорта родителей (или одного из них). Полный список — уточнить по официальному источнику.",
+        "url": null,
+        "sourceUrl": "https://kaktus.media/doc/499030_kak_polychit_svidetelstvo_o_rojdenii_rebenka_bez_pohoda_v_con_otvechaet_mcr.html",
+        "checkedOn": null,
+        "verified": false
+      },
+      {
+        "nameRu": "Единовременное пособие при рождении «Балага сүйүнчү»",
+        "nameKy": "«Балага сүйүнчү» бир жолку жөлөкпулу",
+        "agency": "Уточнить ответственный орган",
+        "whereToApply": "Заявку можно оформить онлайн вместе с регистрацией рождения (госпортал, раздел «Семья»)",
+        "documents": null,
+        "url": null,
+        "sourceUrl": "https://economist.kg/pravo-znat/2024/04/08/rieghistratsiia-rozhdieniia-riebienka-mintsifry-otvietilo-na-samyie-aktualnyie-voprosy/",
+        "checkedOn": null,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "code": "passport",
+    "titleRu": "Получение или замена паспорта (ID-карты)",
+    "titleKy": "Паспорт (ID-карта) алуу же алмаштыруу",
+    "titleEn": "Obtaining or replacing a passport (ID card)",
+    "steps": [
+      {
+        "nameRu": "Выдача или замена паспорта гражданина КР (ID-карты)",
+        "nameKy": "КР жаранынын паспортун (ID-карта) берүү же алмаштыруу",
+        "agency": "ЦОН, Департамент регистрации населения",
+        "whereToApply": "В ЦОН",
+        "documents": null,
+        "url": null,
+        "sourceUrl": null,
+        "checkedOn": null,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "code": "marriage",
+    "titleRu": "Регистрация брака",
+    "titleKy": "Никени каттоо",
+    "titleEn": "Marriage registration",
+    "steps": [
+      {
+        "nameRu": "Подача заявления о регистрации брака",
+        "nameKy": "Никени каттоого арыз берүү",
+        "agency": "ЦОН (приём документов по линии ЗАГС)",
+        "whereToApply": "В ЦОН",
+        "documents": null,
+        "url": null,
+        "sourceUrl": "https://kaktus.media/doc/482707_vse_o_conah_v_kyrgyzstane._adresa_grafiki_raboty_yslygi_i_drygie_osobennosti.html",
+        "checkedOn": null,
+        "verified": false
+      },
+      {
+        "nameRu": "Государственная регистрация брака и получение свидетельства о браке",
+        "nameKy": "Никени мамлекеттик каттоо жана нике тууралуу күбөлүк алуу",
+        "agency": "ЗАГС, ЦОН",
+        "whereToApply": "В ЦОН / органе ЗАГС",
+        "documents": null,
+        "url": null,
+        "sourceUrl": "https://kaktus.media/doc/482707_vse_o_conah_v_kyrgyzstane._adresa_grafiki_raboty_yslygi_i_drygie_osobennosti.html",
+        "checkedOn": null,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "code": "residence_registration",
+    "titleRu": "Регистрация по месту жительства (прописка)",
+    "titleKy": "Жашаган жери боюнча каттоо",
+    "titleEn": "Registration at a new address",
+    "steps": [
+      {
+        "nameRu": "Регистрация по месту жительства",
+        "nameKy": "Жашаган жери боюнча каттоо",
+        "agency": "ЦОН, Департамент регистрации населения",
+        "whereToApply": "В ЦОН (уточнить, есть ли онлайн-вариант)",
+        "documents": null,
+        "url": null,
+        "sourceUrl": null,
+        "checkedOn": null,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "code": "individual_entrepreneur",
+    "titleRu": "Регистрация индивидуального предпринимателя",
+    "titleKy": "Жеке ишкер катары катталуу",
+    "titleEn": "Registration as an individual entrepreneur",
+    "steps": [
+      {
+        "nameRu": "Регистрация ИП в налоговой службе",
+        "nameKy": "Салык кызматында жеке ишкер катары катталуу",
+        "agency": "Государственная налоговая служба (ГНС)",
+        "whereToApply": "Онлайн в «Кабинете налогоплательщика» (раздел «Регистрация», вход через ЕСИ, ЭЦП или Smart-ID KG) или в налоговом органе",
+        "documents": null,
+        "url": "https://cabinet.salyk.kg",
+        "sourceUrl": "https://24.kg/english/283990_Kyrgyzstan_launches_service_for_online_registration_of_entrepreneurs_/amp/",
+        "checkedOn": null,
+        "verified": false
+      },
+      {
+        "nameRu": "Выбор налогового режима, оформление электронного патента (при необходимости)",
+        "nameKy": "Салык режимин тандоо, керек болсо электрондук патент алуу",
+        "agency": "Государственная налоговая служба (ГНС)",
+        "whereToApply": "«Кабинет налогоплательщика»",
+        "documents": null,
+        "url": "https://cabinet.salyk.kg",
+        "sourceUrl": "https://www.24.kg/ekonomika/286841_kabinet_nalogoplatelschika_pochemu_ego_nujno_otkryit_kajdomu_kyirgyizstantsu/",
+        "checkedOn": null,
+        "verified": false
+      }
+    ]
+  }
+]
