@@ -1,0 +1,36 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: navigator
+      POSTGRES_USER: navigator
+      POSTGRES_PASSWORD: navigator
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+
+  nlp:
+    build:
+      context: .
+      dockerfile: nlp-service/Dockerfile
+    ports:
+      - "8000:8000"
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      DB_URL: jdbc:postgresql://db:5432/navigator
+      DB_USER: navigator
+      DB_PASSWORD: navigator
+      NLP_URL: http://nlp:8000
+    ports:
+      - "8080:8080"
+    depends_on:
+      - db
+      - nlp
+
+volumes:
+  pgdata:
