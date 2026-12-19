@@ -1,0 +1,37 @@
+{
+  "mode": "train: 180 requests (../data/requests_seed.csv), test: 92 requests (../data/requests_author.csv)",
+  "threshold": 0.35,
+  "mean_latency_ms": 1.11,
+  "overall": {
+    "n": 92,
+    "accuracy": 0.728,
+    "macro_f1": 0.736,
+    "top3_accuracy_in_scope": 0.977,
+    "oos_recall": 0.571,
+    "false_oos_rate": 0.07
+  },
+  "ky": {
+    "n": 34,
+    "accuracy": 0.676,
+    "macro_f1": 0.731,
+    "top3_accuracy_in_scope": 0.944,
+    "oos_recall": 0.5,
+    "false_oos_rate": 0.167
+  },
+  "ru": {
+    "n": 44,
+    "accuracy": 0.727,
+    "macro_f1": 0.729,
+    "top3_accuracy_in_scope": 1.0,
+    "oos_recall": 0.56,
+    "false_oos_rate": 0.0
+  },
+  "mixed": {
+    "n": 14,
+    "accuracy": 0.857,
+    "macro_f1": 0.865,
+    "top3_accuracy_in_scope": 1.0,
+    "oos_recall": 0.75,
+    "false_oos_rate": 0.0
+  }
+}
