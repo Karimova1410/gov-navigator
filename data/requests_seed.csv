@@ -1,0 +1,181 @@
+text,language,label,source
+Балам төрөлдү кандай документтер керек,ky,birth_of_child,ai_seed
+Бала төрөлгөндө эмнелерди тариздөө керек,ky,birth_of_child,ai_seed
+Жаңы төрөлгөн балага туулгандыгы тууралуу күбөлүктү кантип алам,ky,birth_of_child,ai_seed
+Кызым төрөлдү аны каттоого кайда барыш керек,ky,birth_of_child,ai_seed
+Балага ПИН кантип алса болот,ky,birth_of_child,ai_seed
+Балага сүйүнчү жөлөкпулун кантип алам,ky,birth_of_child,ai_seed
+Уулум төрөлдү эми эмне кылышым керек,ky,birth_of_child,ai_seed
+Төрөттөн кийин баланы каттоо үчүн кайсы кагаздар керек,ky,birth_of_child,ai_seed
+Наристенин туулгандыгын каттоо канча убакыт алат,ky,birth_of_child,ai_seed
+Бала төрөлдү жөлөкпул барбы,ky,birth_of_child,ai_seed
+Паспорт алуу үчүн эмне керек,ky,passport,ai_seed
+ID карта кантип алам,ky,passport,ai_seed
+Паспортумдун мөөнөтү бүттү кантип алмаштырам,ky,passport,ai_seed
+16 жашка толдум паспортту кайдан алам,ky,passport,ai_seed
+Чет өлкөгө чыгуу үчүн паспорт кантип жасатам,ky,passport,ai_seed
+Жаңы ID картага кантип кайрылам,ky,passport,ai_seed
+Паспортту алмаштырууга кандай документтер керек,ky,passport,ai_seed
+Паспорт канча күндө даяр болот,ky,passport,ai_seed
+Фамилиямды өзгөрттүм паспортту кантип жаңыртам,ky,passport,ai_seed
+ID картамды онлайн буйрутма кылса болобу,ky,passport,ai_seed
+Нике каттоо үчүн эмне керек,ky,marriage,ai_seed
+Үйлөнгөнү жатабыз никени кайда каттатабыз,ky,marriage,ai_seed
+Турмушка чыгам ЗАГСка кандай документтер керек,ky,marriage,ai_seed
+Нике тууралуу күбөлүк кантип алынат,ky,marriage,ai_seed
+Үйлөнүү үчүн арызды кантип берем,ky,marriage,ai_seed
+Никеге туруу үчүн кайсы мекемеге барабыз,ky,marriage,ai_seed
+Келинчегим экөөбүз никени каттатабыз эмне кылыш керек,ky,marriage,ai_seed
+Нике каттоонун мөөнөтү канча,ky,marriage,ai_seed
+Чет элдик жаран менен никени кантип каттатса болот,ky,marriage,ai_seed
+Той алдында никени расмий каттоо керекпи,ky,marriage,ai_seed
+Бишкекке көчүп келдим каттоого кантип турам,ky,residence_registration,ai_seed
+Жашаган жерим боюнча каттоо кантип жасалат,ky,residence_registration,ai_seed
+Жаңы батирге көчтүм прописка кантип алам,ky,residence_registration,ai_seed
+Башка шаарга көчсөм каттоону кантип өзгөртөм,ky,residence_registration,ai_seed
+Ижарага алган үйгө каттоого турса болобу,ky,residence_registration,ai_seed
+Каттоодон кантип чыгам,ky,residence_registration,ai_seed
+Айылдан шаарга көчтүм кандай документтер керек,ky,residence_registration,ai_seed
+Дарек боюнча каттоо үчүн кайда барыш керек,ky,residence_registration,ai_seed
+Убактылуу каттоо кантип алынат,ky,residence_registration,ai_seed
+Үй-бүлөм менен көчүп келдик баарыбызды каттоого кантип коем,ky,residence_registration,ai_seed
+Жеке ишкер катары кантип катталам,ky,individual_entrepreneur,ai_seed
+ЖИ ачуу үчүн эмне керек,ky,individual_entrepreneur,ai_seed
+Патент алып иштегим келет кайдан баштайм,ky,individual_entrepreneur,ai_seed
+Өз бизнесимди ачкым келет кандай документтер керек,ky,individual_entrepreneur,ai_seed
+Салык кызматына жеке ишкер катары кантип катталам,ky,individual_entrepreneur,ai_seed
+Дүкөн ачсам кайсы жерден каттоо керек,ky,individual_entrepreneur,ai_seed
+Жеке ишкердикти онлайн каттаса болобу,ky,individual_entrepreneur,ai_seed
+Ишкер болуу үчүн кайсы мекемеге кайрылам,ky,individual_entrepreneur,ai_seed
+Жеке ишкердикти кантип жабам,ky,individual_entrepreneur,ai_seed
+Чач тарач ачкым келет каттоо кантип болот,ky,individual_entrepreneur,ai_seed
+Эртең аба ырайы кандай болот,ky,out_of_scope,ai_seed
+Бишкекте эң жакшы ресторан кайсы,ky,out_of_scope,ai_seed
+Футбол оюну качан башталат,ky,out_of_scope,ai_seed
+Доллардын курсу канча,ky,out_of_scope,ai_seed
+Плов кантип жасалат,ky,out_of_scope,ai_seed
+Кино көрсөткүчтөрү кайда,ky,out_of_scope,ai_seed
+Салам кандайсың,ky,out_of_scope,ai_seed
+Англис тилин кантип тез үйрөнөм,ky,out_of_scope,ai_seed
+Телефонумдун экраны сынды кайда оңдотом,ky,out_of_scope,ai_seed
+Ош шаарына автобус канчада жөнөйт,ky,out_of_scope,ai_seed
+У меня родился ребенок какие документы нужны,ru,birth_of_child,ai_seed
+Что нужно оформить после рождения ребенка,ru,birth_of_child,ai_seed
+Как получить свидетельство о рождении,ru,birth_of_child,ai_seed
+Где зарегистрировать новорожденного,ru,birth_of_child,ai_seed
+Как получить ПИН для ребенка,ru,birth_of_child,ai_seed
+Какое пособие положено при рождении ребенка,ru,birth_of_child,ai_seed
+Родилась дочка что делать дальше,ru,birth_of_child,ai_seed
+Сколько дней дается на регистрацию рождения,ru,birth_of_child,ai_seed
+Как оформить суйунчу на ребенка,ru,birth_of_child,ai_seed
+Нужно зарегистрировать сына куда идти,ru,birth_of_child,ai_seed
+Как получить паспорт,ru,passport,ai_seed
+Что нужно для получения ID карты,ru,passport,ai_seed
+Истек срок паспорта как поменять,ru,passport,ai_seed
+Мне исполнилось 16 где получить паспорт,ru,passport,ai_seed
+Как сделать загранпаспорт,ru,passport,ai_seed
+Какие документы нужны для замены ID карты,ru,passport,ai_seed
+Сколько стоит оформление паспорта,ru,passport,ai_seed
+Поменяла фамилию нужно менять паспорт,ru,passport,ai_seed
+Можно ли записаться на паспорт онлайн,ru,passport,ai_seed
+За сколько дней делают айди карту,ru,passport,ai_seed
+Как зарегистрировать брак,ru,marriage,ai_seed
+Мы хотим пожениться что нужно сделать,ru,marriage,ai_seed
+Какие документы нужны для ЗАГСа,ru,marriage,ai_seed
+Как получить свидетельство о браке,ru,marriage,ai_seed
+Куда подавать заявление на регистрацию брака,ru,marriage,ai_seed
+Выхожу замуж как оформить брак официально,ru,marriage,ai_seed
+Сколько ждать после подачи заявления в ЗАГС,ru,marriage,ai_seed
+Как зарегистрировать брак с иностранцем,ru,marriage,ai_seed
+Можно ли расписаться в день подачи заявления,ru,marriage,ai_seed
+Нужна ли регистрация брака перед свадьбой,ru,marriage,ai_seed
+Переехал в Бишкек как прописаться,ru,residence_registration,ai_seed
+Как сделать прописку по новому адресу,ru,residence_registration,ai_seed
+Как зарегистрироваться по месту жительства,ru,residence_registration,ai_seed
+Переезжаю в другой город что с пропиской,ru,residence_registration,ai_seed
+Можно ли прописаться в съемной квартире,ru,residence_registration,ai_seed
+Как выписаться со старого адреса,ru,residence_registration,ai_seed
+Какие документы нужны для прописки,ru,residence_registration,ai_seed
+Где оформить регистрацию по месту жительства,ru,residence_registration,ai_seed
+Как получить временную регистрацию,ru,residence_registration,ai_seed
+Переехали всей семьей как прописать детей,ru,residence_registration,ai_seed
+Как открыть ИП,ru,individual_entrepreneur,ai_seed
+Хочу зарегистрироваться как индивидуальный предприниматель,ru,individual_entrepreneur,ai_seed
+Как получить патент на работу,ru,individual_entrepreneur,ai_seed
+Что нужно чтобы открыть свой бизнес,ru,individual_entrepreneur,ai_seed
+Как встать на учет в налоговой как ИП,ru,individual_entrepreneur,ai_seed
+Хочу открыть магазин где регистрироваться,ru,individual_entrepreneur,ai_seed
+Можно ли зарегистрировать ИП онлайн,ru,individual_entrepreneur,ai_seed
+Куда обращаться чтобы стать предпринимателем,ru,individual_entrepreneur,ai_seed
+Как закрыть ИП,ru,individual_entrepreneur,ai_seed
+Хочу открыть парикмахерскую как оформиться,ru,individual_entrepreneur,ai_seed
+Какая погода будет завтра,ru,out_of_scope,ai_seed
+Посоветуй хороший ресторан в Бишкеке,ru,out_of_scope,ai_seed
+Когда начнется футбольный матч,ru,out_of_scope,ai_seed
+Какой сейчас курс доллара,ru,out_of_scope,ai_seed
+Как приготовить плов,ru,out_of_scope,ai_seed
+Какие фильмы идут в кино,ru,out_of_scope,ai_seed
+Привет как дела,ru,out_of_scope,ai_seed
+Как быстро выучить английский,ru,out_of_scope,ai_seed
+Где починить экран телефона,ru,out_of_scope,ai_seed
+Во сколько автобус до Оша,ru,out_of_scope,ai_seed
+Балам төрөлдү какие документы нужны,mixed,birth_of_child,ai_seed
+Ребенок туулду че кылыш керек,mixed,birth_of_child,ai_seed
+Балага свидетельство о рождении кантип алам,mixed,birth_of_child,ai_seed
+Новорожденныйды каттоо кайда,mixed,birth_of_child,ai_seed
+Балага ПИН нужен как получить,mixed,birth_of_child,ai_seed
+Суйунчу пособие кантип алса болот,mixed,birth_of_child,ai_seed
+Кызым родилась документтерди кантип оформить,mixed,birth_of_child,ai_seed
+Бала туулду куда идти регистрировать,mixed,birth_of_child,ai_seed
+Рождение ребенка боюнча кандай кагаздар,mixed,birth_of_child,ai_seed
+Уулум родился эмне оформлять керек,mixed,birth_of_child,ai_seed
+Паспорт алыш керек какие документы,mixed,passport,ai_seed
+Айди карта кантип получить,mixed,passport,ai_seed
+Паспортум истек кантип поменять,mixed,passport,ai_seed
+16 жаш болдум где паспорт получить,mixed,passport,ai_seed
+Загранпаспорт кантип жасатса болот,mixed,passport,ai_seed
+ID картаны замена кылыш керек эмне нужно,mixed,passport,ai_seed
+Паспорт канча стоит,mixed,passport,ai_seed
+Фамилияны поменяла паспортту кантип алмаштырам,mixed,passport,ai_seed
+Паспортко онлайн запись барбы,mixed,passport,ai_seed
+Айди карта канча күндө готов болот,mixed,passport,ai_seed
+Брак каттоо үчүн что нужно,mixed,marriage,ai_seed
+Үйлөнгөнү жатабыз ЗАГС какие документы,mixed,marriage,ai_seed
+Свидетельство о браке кантип алам,mixed,marriage,ai_seed
+Никени зарегистрировать кайда барыш керек,mixed,marriage,ai_seed
+Турмушка чыгам как оформить брак,mixed,marriage,ai_seed
+ЗАГСка заявление кантип берем,mixed,marriage,ai_seed
+Нике регистрация сколько ждать керек,mixed,marriage,ai_seed
+Иностранец менен брак кантип каттатса болот,mixed,marriage,ai_seed
+Пожениться үчүн эмне керек,mixed,marriage,ai_seed
+Свадьбага чейин никени регистрировать керекпи,mixed,marriage,ai_seed
+Бишкекке переехал прописка кантип жасайм,mixed,residence_registration,ai_seed
+Прописка жасатыш керек какие документы,mixed,residence_registration,ai_seed
+Жаңы адрес боюнча регистрация кантип,mixed,residence_registration,ai_seed
+Башка шаарга переезжаю пропискада эмне болот,mixed,residence_registration,ai_seed
+Съемный батирге прописаться болобу,mixed,residence_registration,ai_seed
+Эски адрестен выписаться кантип,mixed,residence_registration,ai_seed
+Временная регистрация кантип алынат,mixed,residence_registration,ai_seed
+Каттоо по месту жительства кайда,mixed,residence_registration,ai_seed
+Балдарды прописать кылыш керек кантип,mixed,residence_registration,ai_seed
+Айылдан переехали прописка керек,mixed,residence_registration,ai_seed
+ИП ачыш керек что нужно,mixed,individual_entrepreneur,ai_seed
+Индивидуальный предприниматель катары кантип катталам,mixed,individual_entrepreneur,ai_seed
+Патент алгым келет куда обращаться,mixed,individual_entrepreneur,ai_seed
+Свой бизнес ачкым келет какие документы,mixed,individual_entrepreneur,ai_seed
+Налоговая каттоо ИП кантип,mixed,individual_entrepreneur,ai_seed
+Магазин ачсам регистрация кайда,mixed,individual_entrepreneur,ai_seed
+ИПти онлайн регистрировать болобу,mixed,individual_entrepreneur,ai_seed
+Предприниматель болуш үчүн куда идти,mixed,individual_entrepreneur,ai_seed
+ИПти кантип закрыть кылам,mixed,individual_entrepreneur,ai_seed
+Парикмахерская ачкым келет как оформить,mixed,individual_entrepreneur,ai_seed
+Эртең погода кандай,mixed,out_of_scope,ai_seed
+Бишкекте хороший ресторан кайсы,mixed,out_of_scope,ai_seed
+Футбол качан начнется,mixed,out_of_scope,ai_seed
+Доллар курсу сколько,mixed,out_of_scope,ai_seed
+Плов кантип готовить,mixed,out_of_scope,ai_seed
+Кинодо какие фильмы бар,mixed,out_of_scope,ai_seed
+Салам как дела,mixed,out_of_scope,ai_seed
+Английский тилди кантип быстро үйрөнөм,mixed,out_of_scope,ai_seed
+Телефондун экраны сынды где починить,mixed,out_of_scope,ai_seed
+Ошко автобус во сколько,mixed,out_of_scope,ai_seed

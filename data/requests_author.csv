@@ -1,0 +1,93 @@
+text,language,label,source,note
+Как получить справку о несудимости через Түндүк?,ru,out_of_scope,author,certificate
+Унааны сатып алгандан кийин кантип өзүмө каттатам?,ky,out_of_scope,author,car
+Брак каттоо үчүн ЗАГСка онлайн жазылса болобу?,mixed,marriage,author,
+"Нужно ли подавать декларацию, если нет дохода?",ru,out_of_scope,author,tax
+Чет өлкөдөн алып келген унааны кантип каттоого коём?,ky,out_of_scope,author,car
+Как заменить ID-карту после утери?,ru,passport,author,
+Нике тууралуу күбөлүктүн көчүрмөсүн кантип алам?,ky,marriage,author,
+Баланын төрөлгөндүгү тууралуу күбөлүктү кантип алам?,ky,birth_of_child,author,
+Как получить пособие по уходу за ребёнком?,ru,out_of_scope,author,benefits
+Машинаны переоформить кылуу канча турат?,mixed,out_of_scope,author,car
+Как заказать справку с места жительства онлайн?,ru,out_of_scope,author,certificate
+Үйдү сатып алганда кантип каттатам?,ky,out_of_scope,author,real_estate
+"Как получить справку о том, что не состою в браке?",ru,out_of_scope,author,certificate
+Какие документы нужны для свидетельства о рождении?,ru,birth_of_child,author,
+Бала үчүн пособие оформить кылуу үчүн кайсы документтер керек?,mixed,birth_of_child,author,
+Как подать заявление на регистрацию брака в ЗАГС?,ru,marriage,author,
+Как прописаться в новой квартире в Бишкеке?,ru,residence_registration,author,
+Убактылуу регистрацияны Түндүктөн жасаса болобу?,mixed,residence_registration,author,
+Эски даректен кантип чыгам?,ky,residence_registration,author,
+Как получить справку о стаже из Соцфонда?,ru,out_of_scope,author,pension
+Как переоформить машину после покупки?,ru,out_of_scope,author,car
+Как получить первый паспорт ребёнку 16 лет?,ru,passport,author,
+Жаңы батирге кантип каттоого турам?,ky,residence_registration,author,
+Жөлөкпул алуу үчүн справка кайдан алынат?,mixed,out_of_scope,author,benefits
+"Как поставить на учёт авто, привезённое из-за границы?",ru,out_of_scope,author,car
+Какие документы нужны для развода через ЗАГС?,ru,out_of_scope,author,divorce
+Жер участогун каттоо үчүн кайсы документтер керек?,ky,out_of_scope,author,real_estate
+Где получить справку о доходах для визы?,ru,out_of_scope,author,certificate
+Соттолбогондугу тууралуу маалымкатты кантип алам?,ky,out_of_scope,author,certificate
+Убактылуу каттоону кантип жасаса болот?,ky,residence_registration,author,
+ID-карта жоголсо кайсы ЦОНго барыш керек?,ky,passport,author,
+Үй-бүлөгө көмөк жөлөкпулун кантип алса болот?,ky,out_of_scope,author,benefits
+Госрегистрдан батир боюнча справка кантип алынат?,mixed,out_of_scope,author,real_estate
+Как получить загранпаспорт и какие сроки?,ru,passport,author,
+Бала төрөлгөндө бир жолку жөлөкпулду кантип алса болот?,ky,birth_of_child,author,
+"Как узнать, есть ли обременение на недвижимость?",ru,out_of_scope,author,real_estate
+Как получить справку о составе семьи?,ru,out_of_scope,author,certificate
+Патентти кайдан сатып алса болот?,ky,individual_entrepreneur,author,
+Как выписаться из старого адреса?,ru,residence_registration,author,
+Виза үчүн справка о доходах кайдан алынат?,mixed,out_of_scope,author,certificate
+Как оформить наследство на дом?,ru,out_of_scope,author,inheritance
+Чет өлкөгө чыгуучу паспортту канча күндө жасашат?,ky,passport,author,
+Прописка кылуу үчүн үй ээсинин макулдугу керекпи?,mixed,residence_registration,author,
+Как получить технический паспорт на квартиру?,ru,out_of_scope,author,real_estate
+"Патенттин баасы канча, онлайн төлөсө болобу?",ky,individual_entrepreneur,author,
+Как получить ИНН?,ru,out_of_scope,author,tax
+Айдоочунун күбөлүгүн кантип алмаштырам?,ky,out_of_scope,author,car
+Как получить справку о несудимости?,ru,out_of_scope,author,certificate
+Ажырашуу үчүн кайда кайрылуу керек?,ky,out_of_scope,author,divorce
+Как зарегистрировать договор купли-продажи квартиры?,ru,out_of_scope,author,real_estate
+Төрөлгөндүгү жөнүндө күбөлүккө кандай документтер керек?,ky,birth_of_child,author,
+Можно ли зарегистрировать брак с иностранцем в Кыргызстане?,ru,marriage,author,
+Какие документы нужны для прописки ребёнка?,ru,residence_registration,author,
+16 жашка толгон балага паспорт кантип алынат?,ky,passport,author,
+Как получить справку об отсутствии недвижимости?,ru,out_of_scope,author,certificate
+Как заменить водительские права после окончания срока?,ru,out_of_scope,author,car
+"ID-картаны жоготуп алсам, жаңысын кантип алам?",ky,passport,author,
+Можно ли зарегистрировать ребёнка онлайн через Түндүк?,ru,birth_of_child,author,
+ID-картанын баасы канча?,ky,passport,author,
+"Как закрыть ИП, если не работаю?",ru,individual_entrepreneur,author,
+Соцфонддон стаж боюнча маалымкатты кантип алам?,ky,out_of_scope,author,pension
+Как открыть ИП и сколько это стоит?,ru,individual_entrepreneur,author,
+Баланын свидетельство о рождении кантип алам?,mixed,birth_of_child,author,
+Несудимость справкасын Түндүктөн алса болобу?,mixed,out_of_scope,author,certificate
+Как рассчитать будущую пенсию?,ru,out_of_scope,author,pension
+Сколько стоит и сколько делается ID-карта?,ru,passport,author,
+Жашаган жери тууралуу справканы онлайн алса болобу?,mixed,out_of_scope,author,certificate
+Можно ли сделать временную регистрацию онлайн?,ru,residence_registration,author,
+Пенсияны кантип каттатам?,ky,out_of_scope,author,pension
+Загранпаспорт срочно жасатса болобу?,mixed,passport,author,
+Никени каттоо үчүн кайсы документтер керек?,ky,marriage,author,
+Жеке ишкер катары кантип катталам?,ky,individual_entrepreneur,author,
+"Как вписать отца в свидетельство о рождении, если брак не зарегистрирован?",ru,birth_of_child,author,
+Баланы Түндүк аркылуу каттаса болобу?,ky,birth_of_child,author,
+Какие документы нужны для оформления пенсии?,ru,out_of_scope,author,pension
+Права алмаштыруу үчүн медсправка керекпи?,mixed,out_of_scope,author,car
+Как проверить штрафы по номеру машины?,ru,out_of_scope,author,car
+Батирдин техпаспортун кантип алам?,ky,out_of_scope,author,real_estate
+Как получить права после автошколы?,ru,out_of_scope,author,car
+ЖИни кантип жаап салса болот?,ky,individual_entrepreneur,author,
+Үй-бүлө курамы жөнүндө маалымкат кайдан алынат?,ky,out_of_scope,author,certificate
+Мүлккө тыюу салынганын кантип текшерсе болот?,ky,out_of_scope,author,real_estate
+Мурастык үйдү кантип өз атыма өткөрөм?,ky,out_of_scope,author,inheritance
+Как получить адресную справку?,ru,out_of_scope,author,certificate
+Как зарегистрировать рождение ребёнка и получить свидетельство?,ru,birth_of_child,author,
+Декларацияны cabinet.salyk.kg аркылуу кантип тапшырам?,ky,out_of_scope,author,tax
+Как сдать единую налоговую декларацию онлайн?,ru,out_of_scope,author,tax
+Можно ли записаться в ЦОН на паспорт онлайн?,ru,passport,author,
+Бирдиктүү салык декларациясын кантип тапшырам?,ky,out_of_scope,author,tax
+Нужно ли менять ID-карту при смене фамилии?,ru,passport,author,
+Пенсия оформить кылуу үчүн Соцфондго качан барыш керек?,mixed,out_of_scope,author,pension
+Как купить патент на деятельность и где его оплатить?,ru,individual_entrepreneur,author,
